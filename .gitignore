@@ -1,0 +1,11 @@
+exports/
+.venv/
+__pycache__/
+snore/
+
+.DS_Store
+/.claude/
+/.streamlit/secrets.toml
+/.garminconnect/
+.env
+.env.*

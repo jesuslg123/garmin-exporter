@@ -1,0 +1,7 @@
+[server]
+# Only this Mac can open the app (it controls the microphone and plays your clips).
+address = "localhost"
+headless = true
+
+[browser]
+gatherUsageStats = false
